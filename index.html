@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f3e1d7" />
+  <title>For Mruganshi · 4 Years of Us</title>
+  <meta name="description" content="A little love letter made of pixels — four years since you said yes." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Dancing+Script:wght@500;600;700&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%95%3C/text%3E%3C/svg%3E"
+  />
+</head>
+<body>
+  <!-- INTRO CURTAIN -->
+  <div class="intro" id="intro" aria-hidden="true">
+    <div class="intro__inner">
+      <div class="intro__mono">for</div>
+      <div class="intro__name">Mruganshi</div>
+      <div class="intro__heart">
+        <svg viewBox="0 0 32 29" width="36" height="32" aria-hidden="true">
+          <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,20.6 c6.1-8.6,16-11.5,16-20.6C32,3.8,28.2,0,23.6,0z" fill="currentColor"/>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <!-- FLOATING PETALS LAYER -->
+  <div class="petals" aria-hidden="true"></div>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero__bg" aria-hidden="true"></div>
+
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">April 19 · 2022 — 2026</p>
+      <h1 class="hero__title">
+        <span class="hero__line reveal">Happy 4<sup>th</sup></span>
+        <span class="hero__line script reveal delay-1">Anniversary,</span>
+        <span class="hero__line reveal delay-2">Mruganshi</span>
+      </h1>
+      <p class="hero__sub reveal delay-3">
+        Four years ago today, you said <em>yes</em> — and every day since
+        has been a softer, sweeter version of forever.
+      </p>
+
+      <div class="hero__scroll reveal delay-4" aria-hidden="true">
+        <span>scroll</span>
+        <div class="hero__arrow"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- COUNTDOWN / CELEBRATION -->
+  <section class="countdown-section" id="countdown">
+    <div class="section-wrap">
+      <p class="kicker reveal">the moment</p>
+      <h2 class="countdown__title reveal">
+        <span class="script">Until</span> it's <em>exactly</em> four years.
+      </h2>
+
+      <div class="countdown reveal" id="countdownGrid">
+        <div class="countdown__unit">
+          <div class="countdown__num" data-unit="days">--</div>
+          <div class="countdown__label">days</div>
+        </div>
+        <div class="countdown__unit">
+          <div class="countdown__num" data-unit="hours">--</div>
+          <div class="countdown__label">hours</div>
+        </div>
+        <div class="countdown__unit">
+          <div class="countdown__num" data-unit="minutes">--</div>
+          <div class="countdown__label">minutes</div>
+        </div>
+        <div class="countdown__unit">
+          <div class="countdown__num" data-unit="seconds">--</div>
+          <div class="countdown__label">seconds</div>
+        </div>
+      </div>
+
+      <p class="countdown__caption reveal" id="countdownCaption">
+        Loading the clock of our love…
+      </p>
+    </div>
+  </section>
+
+  <!-- TIMELINE INTRO -->
+  <section class="timeline-intro">
+    <div class="section-wrap narrow">
+      <p class="kicker reveal">five chapters, one love</p>
+      <h2 class="big-title reveal">
+        A little <span class="script">scroll</span> through <br/>us.
+      </h2>
+      <p class="lede reveal">
+        Scroll slowly. The dates don't matter — only that every photo is
+        a memory, and every memory is a reason I'd do it all over again,
+        without changing a thing.
+      </p>
+    </div>
+  </section>
+
+  <!-- CHAPTER I — the beginning -->
+  <section class="chapter" data-chapter="1">
+    <div class="chapter__label">
+      <span class="chapter__numeral">I</span>
+      <span class="chapter__subtitle script">where it began</span>
+    </div>
+    <div class="chapter__content">
+      <figure class="polaroid left reveal">
+        <img src="photos/photo1.jpg" alt="A memory from 2022" loading="lazy" onerror="this.parentElement.classList.add('polaroid--missing')"/>
+        <figcaption>The first <em>yes.</em></figcaption>
+      </figure>
+      <figure class="polaroid right reveal">
+        <img src="photos/photo2.jpg" alt="A memory from 2022" loading="lazy" onerror="this.parentElement.classList.add('polaroid--missing')"/>
+        <figcaption>And every <em>yes</em> after.</figcaption>
+      </figure>
+      <blockquote class="chapter__quote reveal">
+        <p>
+          It started with a question — and an answer that changed
+          every ordinary day into something softer.
+        </p>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- CHAPTER II — learning the love -->
+  <section class="chapter chapter--alt" data-chapter="2">
+    <div class="chapter__label">
+      <span class="chapter__numeral">II</span>
+      <span class="chapter__subtitle script">learning the love</span>
+    </div>
+    <div class="chapter__content">
+      <figure class="polaroid left reveal">
+        <img src="photos/photo3.jpg" alt="A memory from 2023" loading="lazy" onerror="this.parentElement.classList.add('polaroid--missing')"/>
+        <figcaption>Building a <em>we.</em></figcaption>
+      </figure>
+      <figure class="polaroid right reveal">
+        <img src="photos/photo4.jpg" alt="A memory from 2023" loading="lazy" onerror="this.parentElement.classList.add('polaroid--missing')"/>
+        <figcaption>Tiny, <em>enormous</em> moments.</figcaption>
+      </figure>
+      <blockquote class="chapter__quote reveal">
+        <p>
+          The year we learned each other's silences,
+          laughed at the same private jokes, and started saying
+          <em>our</em> instead of <em>mine.</em>
+        </p>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- CHAPTER III — growing, together -->
+  <section class="chapter" data-chapter="3">
+    <div class="chapter__label">
+      <span class="chapter__numeral">III</span>
+      <span class="chapter__subtitle script">growing, together</span>
+    </div>
+    <div class="chapter__content">
+      <figure class="polaroid left reveal">
+        <img src="photos/photo5.jpg" alt="A memory from 2024" loading="lazy" onerror="this.parentElement.classList.add('polaroid--missing')"/>
+        <figcaption>Side by <em>side.</em></figcaption>
+      </figure>
+      <figure class="polaroid right reveal">
+        <img src="photos/photo6.jpg" alt="A memory from 2024" loading="lazy" onerror="this.parentElement.classList.add('polaroid--missing')"/>
+        <figcaption>Soft days, <em>bright</em> nights.</figcaption>
+      </figure>
+      <blockquote class="chapter__quote reveal">
+        <p>
+          Somewhere along the way, you stopped being a person I love
+          and became the <em>place</em> I come home to.
+        </p>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- CHAPTER IV — deeper still -->
+  <section class="chapter chapter--alt" data-chapter="4">
+    <div class="chapter__label">
+      <span class="chapter__numeral">IV</span>
+      <span class="chapter__subtitle script">deeper still</span>
+    </div>
+    <div class="chapter__content">
+      <figure class="polaroid left reveal">
+        <img src="photos/photo7.jpg" alt="A memory from 2025" loading="lazy" onerror="this.parentElement.classList.add('polaroid--missing')"/>
+        <figcaption>Our <em>ordinary</em> magic.</figcaption>
+      </figure>
+      <figure class="polaroid right reveal">
+        <img src="photos/photo8.jpg" alt="A memory from 2025" loading="lazy" onerror="this.parentElement.classList.add('polaroid--missing')"/>
+        <figcaption>Still <em>us.</em> Only better.</figcaption>
+      </figure>
+      <blockquote class="chapter__quote reveal">
+        <p>
+          A year of holding hands through the beautiful, the boring,
+          and the bewildering — and wanting, every time, to hold on tighter.
+        </p>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- CHAPTER V — today -->
+  <section class="chapter chapter--finale" data-chapter="5">
+    <div class="chapter__label">
+      <span class="chapter__numeral">V</span>
+      <span class="chapter__subtitle script">&amp; here we are</span>
+    </div>
+    <div class="chapter__content chapter__content--center">
+      <figure class="polaroid center large reveal">
+        <img src="photos/photo9.jpg" alt="Us, now" loading="lazy" onerror="this.parentElement.classList.add('polaroid--missing')"/>
+        <figcaption>Four years of <em>you &amp; me.</em></figcaption>
+      </figure>
+      <figure class="polaroid center reveal">
+        <img src="photos/photo10.jpg" alt="Us, now" loading="lazy" onerror="this.parentElement.classList.add('polaroid--missing')"/>
+        <figcaption>And a thousand <em>more</em> to go.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- LOVE LETTER -->
+  <section class="letter">
+    <div class="letter__paper">
+      <p class="letter__salutation script reveal">My Mruganshi,</p>
+
+      <div class="letter__body">
+        <p class="reveal">
+          Four years. It's strange how these four years passed. It still
+          feels like we are <em>still in the college.</em> I still remember
+          us going mess everyday, canteen or shamiyana for dinner, you
+          motivating me to go to classes, taking same courses as much as
+          possible, going on dates in city, going for walks, enjoying EDM
+          and prom nights at fests and what not! I just <em>miss them alot.</em>
+        </p>
+
+        <p class="reveal">
+          Yes we have come a long way. Our relationship has seen many
+          ups and downs. We have done many <em>jagda</em>, moments like
+          almost on breakup and then still patching up and
+          <em>not giving up on each other.</em> We have come a long way.
+        </p>
+
+        <p class="reveal">
+          Thank you for four years of patience, tenderness, and
+          the kind of love that makes a person <em>brave.</em> Thank you
+          for the mornings. Thank you for the messy in-betweens.
+          Thank you, most of all, for <em>saying yes.</em>
+        </p>
+
+        <p class="reveal">
+          I'd propose again tomorrow. And the day after. And every day
+          for the rest of our very long, very <em>us, forever.</em>
+        </p>
+      </div>
+
+      <p class="letter__signoff reveal">
+        Yours — always, and then a little longer,
+      </p>
+      <p class="letter__signature script reveal">Shubham</p>
+    </div>
+  </section>
+
+  <!-- FINALE -->
+  <section class="finale">
+    <div class="section-wrap narrow">
+      <p class="kicker reveal">and now</p>
+      <h2 class="finale__title reveal">
+        Here's to <span class="script">year five.</span>
+      </h2>
+      <p class="finale__sub reveal">
+        And six. And ten. And every ordinary, extraordinary one after.
+      </p>
+
+      <div class="finale__heart reveal" aria-hidden="true">
+        <svg viewBox="0 0 32 29" width="44" height="40">
+          <path d="M23.6,0c-3.4,0-6.3,2.7-7.6,5.6C14.7,2.7,11.8,0,8.4,0C3.8,0,0,3.8,0,8.4c0,9.4,9.5,11.9,16,20.6 c6.1-8.6,16-11.5,16-20.6C32,3.8,28.2,0,23.6,0z" fill="currentColor"/>
+        </svg>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Made with every ounce of love I have — for Mruganshi, by Shubham.</p>
+    <p class="footer__tiny">19 · 04 · 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
